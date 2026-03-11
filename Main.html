@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wayne's website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Wayne's Digital Space</h1>
+</header>
+<nav>
+    <a href="about.html">About</a> |
+    <a href="people.html">People</a>
+</nav>
+
+<main>
+    <div class="card">
+       <h2>My Projects</h2>
+        <div class="Projects">
+            <h3>Website Experiment</h3>
+            <p> My first step into the web universe.</p>
+        </div>
+
+        <div class="Project">
+        <h3> Python Adventures</h3>
+        <p>Learning how computers think.</p>
+        </div>
+    </div>
+    <div class="card">
+            <h2>Send Me a Message</h2>
+            <form>
+                <input type="text" placeholder="Your name">
+                <br><br>
+
+                <input type="email" placeholder="your email">
+                <br><br>
+
+                <textarea placeholder="Your message"></textarea>
+                <br><br>
+                <button class="btn" onclick="greet()">Enter Site</button>
+            </form>
+    </div>
+    <p>Welcome to my first real website.
+    Built by own hands</p>
+    <p>Hello
+    <span class="magic">Wayne</span> Coder</p>
+</main>
+<div class="card">
+    <h2>My Skills</h2>
+    <div class="row">
+        <div class="box">HTML</div>
+        <div class="box">CSS</div>
+        <div class="box">Learning Power</div>
+    </div>
+</div>
+<footer>
+    <p>Created with Html courage</p>
+</footer>
+<Script>
+    function greet(){
+        let name = "Wayne";
+        alert("Welcome to the site," + name);
+    }
+</Script>
+</body>
+</html>

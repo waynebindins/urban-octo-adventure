@@ -1,0 +1,84 @@
+body {
+    background: #0e0e0e;
+    color: white;
+    font-family: "arial";
+    text-align: center;
+}
+
+nav a:hover{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.card:hover {
+    background: #181818;
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    border: 3px solid white;
+    border-radius: 10px;
+    transform: scale(1.05);
+    transition: 1.0s
+
+}
+footer {
+    background: white;
+    font-family: Arial Bahnschrift;
+    color: black;
+    border: 40px solid white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+}
+.avatar {
+    width: 190px;
+    border-radius: 30%;
+    margin: 10px;
+}
+.Projects {
+    background: #202020;
+    padding: 10px;
+    margin: 10px;
+    border-left: 3px solid cyan;
+}
+.magic {
+    color: cyan;
+
+}
+.row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.box {
+    display: background: #202020;
+    padding: 10px;
+    border-radius: 6px;
+    gap: 10px;
+}
+.btn {
+    background: cyan;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+.btn:hover {
+    background: white;
+}
+.Sp {
+    color: cyan;
+}
+input, textarea {
+    width: 80%;
+    padding: 8px;
+    background: #101010;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+textarea {
+    height: 80px;
+}
+
+
+
